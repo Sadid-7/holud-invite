@@ -111,7 +111,7 @@ export const content = {
     endpoint: '',
     // Optional WhatsApp number with country code, e.g. 8801712345678.
     // Adds a "Reply on WhatsApp" link, and is used if no endpoint is set.
-    whatsapp: '',
+    whatsapp: '8801959694769',
   },
 
   gallery: {

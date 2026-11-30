@@ -1,17 +1,18 @@
-# Nusrat & Tahmid — wedding invitation
+# Nusrat & Tahmid — Gaye Holud invitation
 
-A palki-themed invitation site (React + Vite + framer-motion), free to host on Vercel.
+A yellow, marigold-and-turmeric invitation site (React + Vite + framer-motion), ported from a Framer template and free to host on Vercel.
 
 ## Change the words, dates, photos or RSVP
-Everything lives in **`src/content.js`**. Each English line has a Bangla twin ending in `Bn`.
+Everything lives in **`src/content.js`**, one block per section:
+opening envelope, hero, countdown, story, events, venue, RSVP, gallery and closing.
+
+Photos are in `public/photos` (`p01.jpg` … `p16.jpg`). Replace a file with the same name, or point a `photo(n, 'description')` entry in `content.js` at another number.
 
 ### Receive RSVPs (free)
 In `src/content.js` → `rsvp`:
-- **By email (easiest):** set `provider: 'formsubmit'` and `endpoint: 'you@example.com'`.
-  The first reply sends a one-time "Activate" email to that address; click it, and every RSVP after that arrives in your inbox.
-- **Formspree:** `provider: 'formspree'`, `endpoint: 'https://formspree.io/f/xxxx'`.
+- **WhatsApp (current):** `whatsapp: '8801XXXXXXXXX'` with `endpoint: ''`. "Send RSVP" opens WhatsApp with the reply pre-written.
+- **Formspree (email):** `provider: 'formspree'`, `endpoint: 'https://formspree.io/f/xxxx'`.
 - **Google Sheet:** `provider: 'sheets'`, `endpoint:` your Apps Script web-app URL.
-- **WhatsApp:** set `whatsapp: '8801XXXXXXXXX'`. With no endpoint, "Send RSVP" opens WhatsApp with the reply pre-written.
 
 ## Run locally
 ```
